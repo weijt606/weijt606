@@ -6,11 +6,16 @@
   Solo AI builder · multi-agent maximalist · I ship weird ideas before they make sense.
 </p>
 
+<p align="center">
+  <img src="assets/graph.svg" width="720" alt="project graph: agents, apps, tools, creative and orgs around weijt606, with shared traits lighting up in turn; every project is linked in the lists below" />
+</p>
+
 ---
 
 ### Agents
 
 - [polyharness](https://github.com/weijt606/polyharness): agent that rewrites its own prompts, tools and harness on a loop
+- [deepdive](https://github.com/weijt606/deepdive): Mac app where you describe a task and a DeepSeek model clicks and types it done
 - [ai-agent-map](https://github.com/weijt606/ai-agent-map): visual map of the AI agent landscape
 - [agentagora](https://github.com/agentagora): where agents discover, collaborate with and pay each other
 
@@ -35,6 +40,7 @@
 - [VibeRave](https://github.com/weijt606/VibeRave): live-code rave music by voice and tap
 - [VibeRave-Live](https://github.com/weijt606/VibeRave-Live): interactive booth, speak or gesture and AI plays Strudel live on the big screen
 - [GRAVOFF](https://github.com/weijt606/gravoff): anti-gravity car browser game, drive upside down and stick the landing ([play](https://foudreai.com))
+- [pixel-story-video-skill](https://github.com/weijt606/pixel-story-video-skill): agent skill that turns a poem or a piece of history into a narrated pixel-art video (Chinese narration)
 
 ---
 
