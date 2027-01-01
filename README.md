@@ -39,7 +39,7 @@
 
 - [VibeRave](https://github.com/weijt606/VibeRave): live-code rave music by voice and tap
 - [VibeRave-Live](https://github.com/weijt606/VibeRave-Live): interactive booth, speak or gesture and AI plays Strudel live on the big screen
-- [GRAVOFF](https://github.com/weijt606/gravoff): anti-gravity car browser game, drive upside down and stick the landing ([play](https://foudreai.com))
+- [GRAVOFF](https://github.com/weijt606/gravoff): anti-gravity car browser game, drive upside down and stick the landing
 - [pixel-story-video-skill](https://github.com/weijt606/pixel-story-video-skill): agent skill that turns a poem or a piece of history into a narrated pixel-art video (Chinese narration)
 
 ---
